@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Disable Devtool in Production -->
+    <script>
+      (function() {
+        if (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1' && window.location.hostname !== '[::1]') {
+          var script = document.createElement('script');
+          script.setAttribute('disable-devtool-auto', '');
+          script.src = 'https://cdn.jsdelivr.net/npm/disable-devtool@0.3.9';
+          script.setAttribute('md5', '1aabac6d068eef6a7bad3fdf50a05cc8');
+          script.setAttribute('tk-name', 'ddtk');
+          document.head.appendChild(script);
+        }
+      })();
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-0WEBRN8YMC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-0WEBRN8YMC');
+    </script>
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2490018189355476"
+     crossorigin="anonymous"></script>
+    <link rel="icon" type="image/png" href="/uno logo.png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="apple-touch-icon" href="/uno logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="UNO Online" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0f172a" />
+    <!-- DNS prefetch / preconnect for performance (Core Web Vitals) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://www.google-analytics.com" />
+    <script>
+      window.deferredPrompt = null;
+      window.addEventListener('beforeinstallprompt', function(e) {
+        e.preventDefault();
+        window.deferredPrompt = e;
+        window.dispatchEvent(new CustomEvent('pwa-install-available'));
+      });
+
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/sw.js').then(function(reg) {
+            // Check for new version on tab focus/return
+            document.addEventListener('visibilitychange', function() {
+              if (document.visibilityState === 'visible') {
+                reg.update();
+              }
+            });
+
+            // Listen for new version installed
+            reg.addEventListener('updatefound', function() {
+              var newWorker = reg.installing;
+              if (newWorker) {
+                newWorker.addEventListener('statechange', function() {
+                  if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                    console.log('[SW] New version ready, refreshing for latest updates...');
+                    window.location.reload();
+                  }
+                });
+              }
+            });
+          }).catch(function(err) {
+            console.log('ServiceWorker registration failed: ', err);
+          });
+
+          // Reload only when a NEW SW takes control over an EXISTING one (never on first install)
+          var hadController = !!navigator.serviceWorker.controller;
+          var refreshing = false;
+          navigator.serviceWorker.addEventListener('controllerchange', function() {
+            if (hadController && !refreshing) {
+              refreshing = true;
+              window.location.reload();
+            }
+          });
+        });
+      }
+    </script>
+
+    <!-- ═══════════════════════════════════════════════════════
+         PRIMARY SEO — targeting UNO Online search intent
+    ═══════════════════════════════════════════════════════ -->
+    <title>Play UNO Online Free | Multiplayer with Friends, AI &amp; Quick Match</title>
+    <meta name="description" content="Play UNO Online Free instantly in your browser. Join Quick Match with real players, invite friends with a room code, or play against AI. Enjoy Classic, UNO Flip, UNO No Mercy, and UNO Liar's Edition with no download or registration required." />
+    <meta name="keywords" content="uno online, online uno, play uno online, uno multiplayer, uno game, play uno with friends free, online uno multiplayer, free browser card game, uno flip, uno flip online, uno no mercy, play uno no mercy online, uno liars, uno liar's edition, play uno liars online" />
+    <meta name="author" content="UNO With Friends" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <link rel="canonical" href="https://unomultiplayer.me/" />
+
+    <!-- ═══════════════════════════════════════════════════════
+         OPEN GRAPH
+    ═══════════════════════════════════════════════════════ -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://unomultiplayer.me/" />
+    <meta property="og:title" content="Play UNO Online Free | Multiplayer with Friends, AI &amp; Quick Match" />
+    <meta property="og:description" content="Play UNO Online Free instantly in your browser. Join Quick Match with real players, invite friends with a room code, or play against AI. Enjoy Classic, UNO Flip, UNO No Mercy, and UNO Liar's Edition with no download or registration required." />
+    <meta property="og:image" content="https://unomultiplayer.me/icon-512.png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:image:alt" content="UNO Online multiplayer card game — play free in browser" />
+    <meta property="og:site_name" content="UNO With Friends" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- ═══════════════════════════════════════════════════════
+         TWITTER / X CARD
+    ═══════════════════════════════════════════════════════ -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Play UNO Online Free | Multiplayer with Friends, AI &amp; Quick Match" />
+    <meta name="twitter:description" content="Play UNO Online Free instantly in your browser. Join Quick Match with real players, invite friends with a room code, or play against AI. Enjoy Classic, UNO Flip, UNO No Mercy, and UNO Liar's Edition with no download or registration required." />
+    <meta name="twitter:image" content="https://unomultiplayer.me/icon-512.png" />
+    <meta name="twitter:image:alt" content="UNO Online multiplayer card game" />
+    <meta name="twitter:site" content="@unowithfriends" />
+
+    <!-- ═══════════════════════════════════════════════════════
+         STRUCTURED DATA — SoftwareApplication (WebApplication / Game)
+         Signals to Google this is a free playable web game
+    ═══════════════════════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoGame",
+      "name": "UNO With Friends",
+      "alternateName": ["UNO No Mercy Online", "UNO Online Multiplayer"],
+      "url": "https://unomultiplayer.me/",
+      "installUrl": "https://unomultiplayer.me/",
+      "applicationCategory": "GameApplication",
+      "applicationSubCategory": "Card Game",
+      "operatingSystem": "Windows, macOS, Linux, Android, iOS, ChromeOS",
+      "browserRequirements": "Requires JavaScript. Works on Chrome, Firefox, Safari, Edge.",
+      "softwareVersion": "2.1",
+      "datePublished": "2025-01-01",
+      "dateModified": "2026-11-28",
+      "inLanguage": "en",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "description": "Free online multiplayer UNO card game. Play UNO No Mercy (Show Em No Mercy) with full stacking rules and 25-card elimination, UNO Liar's Edition with face-down bluffing and Wild Liar's Challenge, UNO Flip with Light and Dark sides, and Classic UNO — with friends or AI bots. Installable as a PWA — no download or registration required.",
+      "featureList": [
+        "UNO No Mercy — stacking draw cards, 25-card elimination (Mercy Rule), Skip Everyone, Discard All, Wild Shuffle Hands, 7/0 hand swap",
+        "UNO Liar's Edition — official 112-card JLH43 deck, face-down bluffing, bluff challenges, Wild Liar's Challenge interrogation, 7/0 hand swap",
+        "UNO Flip — Light Side and Dark Side with Wild Draw Color and Draw Five",
+        "Classic UNO — up to 6 players multiplayer",
+        "Smart AI bot opponents",
+        "Real-time WebSocket multiplayer lobbies",
+        "Installable as a Progressive Web App (PWA) — works offline",
+        "No download, no registration, 100% free"
+      ],
+      "screenshot": {
+        "@type": "ImageObject",
+        "url": "https://unomultiplayer.me/uno%20no%20mercey.jpg",
+        "width": 1200,
+        "height": 630,
+        "caption": "UNO No Mercy online multiplayer game screenshot"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://unomultiplayer.me/icon-512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+    </script>
+
+    <!-- ═══════════════════════════════════════════════════════
+         STRUCTURED DATA — WebSite
+         Establishes the site as a named entity for Google Knowledge
+         and enables potential Sitelinks Search Box in SERPs
+    ═══════════════════════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "UNO With Friends",
+      "url": "https://unomultiplayer.me/",
+      "description": "Play UNO No Mercy, UNO Liar's Edition, UNO Flip, and Classic UNO online free — multiplayer with friends or vs AI bots, no download needed.",
+      "inLanguage": "en",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://unomultiplayer.me/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- ═══════════════════════════════════════════════════════
+         STRUCTURED DATA — FAQPage
+         Targets question-based searches for UNO No Mercy
+         ("uno no mercy rules", "how to play uno no mercy", etc.)
+    ═══════════════════════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this UNO game free to play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — completely free. No download, no account, no payment. The game runs entirely in your browser. You can also install it as a Progressive Web App (PWA) on your phone or desktop at no cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to download anything to play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nothing to download. Open the site in any modern browser — Chrome, Firefox, Safari, or Edge — on phone, tablet, or desktop, and you're ready to play. An optional PWA install is available for a fullscreen app-like experience."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I play UNO online with friends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click Play with Friends, enter your name, and create a room. You'll get a 6-character room code and a shareable invite link. Send it to your friends, they join, mark themselves ready, and the host starts the game. Supports 2–6 players. AI bots can fill empty seats."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Quick Match?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quick Match puts you into a matchmaking queue with real players online. No room code needed — just click Play Quick Match and wait a few seconds. Once matched, everyone votes on which game mode to play (Classic, UNO Flip, or UNO No Mercy) before the round starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What game modes are available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Four modes: Classic UNO (standard rules, first to empty hand wins), UNO Flip (double-sided deck with a Light Side and a more brutal Dark Side), UNO No Mercy (stacking draw cards, special action cards, and a 25-card elimination rule), and UNO Liar's Edition (face-down bluffing, bluff challenges, 7/0 hand swaps, and the Wild Liar's Challenge interrogation)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is UNO Liar's Edition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UNO Liar's Edition (based on the official JLH43 deck) lets you play Liar cards face-down and declare any legal matching card — whether telling the truth or bluffing. Opponents can Call Bluff to expose a lie, or let unchallenged bluffs take full effect. Includes the Wild Liar's Challenge card where all opponents secretly submit cards for interrogation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I play UNO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each player starts with 7 cards. On your turn, match the top card of the discard pile by color, number, or symbol. If you can't match, draw one card and play it if possible, otherwise pass. Use action cards (Skip, Reverse, Draw Two, Wild, Wild Draw Four) strategically. Call UNO when you're down to one card — if someone catches you before you call it, you draw 2. First to empty their hand wins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is UNO Flip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UNO Flip is a variant with a double-sided deck. The game starts on the Light Side with standard colors (Red, Blue, Green, Yellow). When a Flip card is played, all hands, the draw pile, and the discard pile flip to the Dark Side (Orange, Pink, Teal, Purple). The Dark Side has stronger cards: Draw Five, Skip Everyone, and Wild Draw Color. Flipping back requires another Flip card."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is UNO No Mercy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UNO No Mercy (officially UNO Show 'Em No Mercy by Mattel) is an enhanced version with stacking draw cards — +2 and +4 penalties accumulate until someone absorbs them. Any player whose hand reaches 25 cards is eliminated. Extra cards include Skip Everyone, Discard All, and Wild Shuffle Hands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I play against AI bots?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Click Play against AI, add 1–3 CPU bots, choose your game mode, and start immediately. The bots play intelligently — they stack draw cards in No Mercy, save Wild cards for the right moment, and challenge Wild Draw Fours when appropriate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the turn timer work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each player gets 30 seconds per turn, shown as a ring around their avatar that changes from green to yellow to red as time runs out. If time expires, the server draws a card automatically and passes the turn. This keeps games moving without anyone stalling."
+          }
+        }
+      ]
+    }
+    </script>
+    <script>
+      window.__SEO_DATA__ = {
+        h1: "Play UNO Online Free",
+        seoContent: {
+          title1: "What Is This?",
+          text1: "A free browser card game where you play UNO with real people or AI opponents — no download, no account required. Works on any device with a modern browser. Four full game modes: Classic UNO, UNO Flip, UNO No Mercy, and UNO Liar's Edition.",
+          title2: "How to Get Started",
+          text2: "Type your name, then pick Play with Friends, Play Quick Match, or Play against AI. For a private game, create a room and share the 6-character code or invite link with your group. For Quick Match, you're instantly matched with real players online — everyone votes on a game mode before the round starts.",
+          title3: "Game Modes",
+          text3: "Classic UNO follows the standard rules most people know. UNO Flip adds a double-sided deck that flips between a Light Side and a brutal Dark Side mid-game. UNO No Mercy brings stacking draw cards and a 25-card elimination rule. UNO Liar's Edition lets you play cards face-down, bluff your declarations, and call out liars."
+        }
+      };
+    </script>
+    <script type="module" crossorigin src="/assets/rolldown-runtime-Cyuzqnbw.js"></script>
+    <script type="module" crossorigin src="/assets/vendor-others-DMWKvAWa.js"></script>
+    <script type="module" crossorigin src="/assets/vendor-DzIGeSnD.js"></script>
+    <script type="module" crossorigin src="/assets/main-eEYzFNQ-.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-CuZaQ_Dk.css">
+    <link rel="stylesheet" crossorigin href="/assets/src-CVPZweGB.css">
+  </head>
+  <body>
+    <div id="root">
+      <noscript>
+        <header>
+          <h1>Play UNO Online With Friends</h1>
+        </header>
+        <main>
+          <section>
+            <h2>UNO No Mercy Online — Free Browser Multiplayer Card Game</h2>
+            <p>Welcome to <strong>UNO With Friends</strong> — the only free browser game where you can <strong>play UNO No Mercy online</strong> with friends or against AI bots, with zero downloads and zero registration. Our platform faithfully implements all official <strong>UNO No Mercy rules</strong> (UNO Show 'Em No Mercy by Mattel) including <strong>stacking draw cards</strong>, the <strong>25-card Mercy Rule elimination</strong>, Wild Draw Four challenges, Skip Everyone, Discard All, Wild Shuffle Hands, and the 7/0 hand-swap mechanics.</p>
+            <p>To start a game of <strong>UNO No Mercy online free</strong>, simply enter your name, choose "No Mercy" as your game mode, and either host a private room or join one with a 6-character code. Share the invite link with friends and start playing in seconds — no app, no login, no paywall.</p>
+
+            <h2>What Is UNO No Mercy (UNO Show Em No Mercy)?</h2>
+            <p><strong>UNO Show 'Em No Mercy</strong> — commonly searched as <strong>UNO No Mercy</strong> — is the brutally enhanced version of the classic UNO card game released by Mattel. Its two defining mechanics are <strong>draw card stacking</strong> (where +2 and +4 penalties accumulate until someone absorbs them) and the <strong>Mercy Rule</strong>, which instantly eliminates any player whose hand reaches 25 or more cards. The result is one of the most tense, aggressive, and strategically demanding card games ever made.</p>
+            <p>Our <strong>UNO No Mercy online</strong> platform supports real-time multiplayer rooms for up to 6 players via WebSocket connections, as well as AI bot opponents that understand stacking, challenge Wild Draw Fours, and adapt to the active game mode.</p>
+
+            <h2>UNO No Mercy Rules — Complete Guide</h2>
+            <ul>
+              <li><strong>Objective:</strong> Be the first to empty your hand, or be the last player standing after others are eliminated.</li>
+              <li><strong>Stacking draw cards:</strong> Draw Two and Wild Draw Two stack. Counter with an equal or higher draw card to pass the penalty. Wild Draw Four stacks only with Wild Draw Four.</li>
+              <li><strong>25-card Mercy Rule:</strong> Any player holding 25+ cards at the end of a turn is immediately eliminated.</li>
+              <li><strong>UNO Call:</strong> Declare UNO with 1 card remaining. Opponents can catch you — getting caught means drawing 2 penalty cards.</li>
+              <li><strong>Wild Draw Four Challenge:</strong> Only playable when you have no matching color. Challenger wins if bluff is confirmed (offender draws 4); failed challenge costs 6 cards.</li>
+              <li><strong>Seven (7):</strong> Swap hands with any player of your choice.</li>
+              <li><strong>Zero (0):</strong> Rotate all hands one position in the current play direction.</li>
+            </ul>
+
+            <h2>UNO No Mercy Special Cards</h2>
+            <ul>
+              <li><strong>Draw Two (+2):</strong> Next player draws 2 and skips, unless they counter-stack.</li>
+              <li><strong>Wild Draw Two:</strong> Choose color; next player draws 2. Stackable with Draw Two.</li>
+              <li><strong>Wild Draw Four (+4):</strong> Choose color; next player draws 4. Challengeable. Stackable with Wild Draw Four only.</li>
+              <li><strong>Skip Everyone:</strong> All other players skipped — you take an extra turn immediately.</li>
+              <li><strong>Discard All:</strong> Instantly discard every card of a chosen color from your hand.</li>
+              <li><strong>Wild Shuffle Hands:</strong> Collect all hands, shuffle, redistribute at random.</li>
+              <li><strong>Reverse:</strong> Reverses play direction.</li>
+              <li><strong>Skip:</strong> Skips the next player.</li>
+              <li><strong>Wild:</strong> Change active color.</li>
+            </ul>
+
+            <h2>Core UNO Rules (All Modes)</h2>
+            <p>The core gameplay follows the official <strong>uno rules</strong>. Each player starts with 7 cards. Match the top discard by color, number, or symbol. If you cannot match, draw one card and play it if possible — otherwise pass. Use action cards like the <strong>uno reverse card</strong>, Skip, Draw Two, and Wild to control the flow. Yell <strong>UNO</strong> when you have one card left or risk a 2-card penalty.</p>
+            <p>This platform also features <strong>UNO Flip</strong> with a double-sided deck. Start on the Light Side (Red, Blue, Green, Yellow) and flip to the brutal Dark Side (Orange, Pink, Teal, Purple) with Draw Five, Skip Everyone, and Wild Draw Color when a Flip card is played.</p>
+
+            <h2>UNO Liar's Edition — Bluff &amp; Deception</h2>
+            <p>In <strong>UNO Liar's Edition</strong> (official JLH43 deck), you can play Liar cards face-down and declare any legal matching card — truth or bluff. Opponents can <strong>Call Bluff</strong> within the challenge window to catch liars (forcing them to draw penalty cards and revert their play), while failed challenges penalize the accuser. Play a <strong>Wild Liar's Challenge</strong> card to force every opponent to secretly submit a card in the chosen color for an interrogation round.</p>
+          </section>
+
+          <section>
+            <h2>Explore Game Modes</h2>
+            <div>
+              <h3>UNO No Mercy (Show 'Em No Mercy)</h3>
+              <p>The most brutal UNO edition. Stacking draw cards, the 25-card elimination Mercy Rule, Skip Everyone, Discard All, Wild Shuffle Hands, and 7/0 hand swaps. <strong>Play UNO No Mercy online free</strong> with up to 6 players or AI bots — no download required.</p>
+            </div>
+            <div>
+              <h3>Classic UNO</h3>
+              <p>The original. Match by color, number, or action symbol. Use Reverse, Skip, Draw Two, and Wild cards to empty your hand first.</p>
+            </div>
+            <div>
+              <h3>UNO Flip!</h3>
+              <p>Double-sided deck. Light Side standard play; trigger a Flip card to unleash the aggressive Dark Side with Draw Five, Skip Everyone, and Wild Draw Color.</p>
+            </div>
+          </section>
+
+          <section>
+            <h2>Frequently Asked Questions — UNO No Mercy Online</h2>
+            <article>
+              <h3>Can I play UNO No Mercy online for free?</h3>
+              <p>Yes! <strong>UNO With Friends</strong> lets you <strong>play UNO No Mercy online for free</strong> — no download, no registration, no payment. Create a room, share the link with friends, or play vs AI bots instantly.</p>
+            </article>
+            <article>
+              <h3>What are the UNO No Mercy stacking rules?</h3>
+              <p>In <strong>UNO No Mercy</strong>, draw card stacking is a core official mechanic. A Draw Two played against you can be countered by playing another Draw Two, passing the combined +4 penalty forward. The chain continues until someone cannot counter — that player absorbs the full accumulated total. Draw Two stacks with Wild Draw Two. Wild Draw Four stacks only with Wild Draw Four.</p>
+            </article>
+            <article>
+              <h3>What is the 25-card elimination rule?</h3>
+              <p>The <strong>Mercy Rule</strong> in UNO No Mercy instantly eliminates any player whose hand reaches 25 or more cards at the end of a turn. Their cards are removed, and play continues. The last remaining player wins.</p>
+            </article>
+            <article>
+              <h3>How do you win UNO No Mercy?</h3>
+              <p>Win by being the first to play all your cards, or be the last player standing after others are eliminated by the Mercy Rule. Stack draw cards aggressively, use Skip Everyone to chain turns, and deploy Discard All to shed large color groups instantly.</p>
+            </article>
+            <article>
+              <h3>What is UNO Show Em No Mercy?</h3>
+              <p><strong>UNO Show 'Em No Mercy</strong> is the official name for the enhanced UNO variant by Mattel featuring stacking draw penalties, 25-card player elimination, and extra powerful action cards. Our platform implements these rules online for free.</p>
+            </article>
+            <article>
+              <h3>How to play UNO online with friends?</h3>
+              <p>Enter your name, choose No Mercy (or Flip or Classic), then click <strong>Host Game</strong>. Share the 6-character room code or invite link. Friends join with <strong>Join Game</strong>. Host starts the game when everyone is ready. Supports up to 6 players.</p>
+            </article>
+            <article>
+              <h3>Is UNO With Friends free?</h3>
+              <p>100% free. No account, no download, no subscription. Real-time WebSocket multiplayer runs entirely in your browser.</p>
+            </article>
+            <article>
+              <h3>What is the Wild Draw Four challenge in UNO No Mercy?</h3>
+              <p>A Wild Draw Four may only be played if you have no matching color card. The targeted player can challenge before drawing. Successful challenge: offender draws 4. Failed challenge: challenger draws 6 (4 + 2 penalty).</p>
+            </article>
+            <article>
+              <h3>How many cards in a UNO No Mercy deck?</h3>
+              <p>The official UNO Show 'Em No Mercy physical deck contains 112 cards — more than the standard 108-card Classic deck — adding Wild Draw Two, Skip Everyone, Discard All, and Wild Shuffle Hands cards.</p>
+            </article>
+            <article>
+              <h3>How does the turn timer work?</h3>
+              <p>Each player has 30 seconds per turn. A depleting progress ring around your avatar shows remaining time — green, then yellow, then red. If time expires, the server automatically draws a card and passes the turn. The timer syncs in real time across all players.</p>
+            </article>
+            <article>
+              <h3>Can I play UNO against a computer bot?</h3>
+              <p>Yes. Select "Play with Computer", add 1–3 CPU bots, choose No Mercy, Flip, or Classic, and start instantly. Bots stack draw cards strategically and challenge Wild Draw Fours when appropriate.</p>
+            </article>
+            <article>
+              <h3>What happens when you call UNO?</h3>
+              <p>You must call <strong>UNO</strong> immediately when you play your second-to-last card, leaving only 1 card in your hand. If an opponent catches you with 1 card before you call UNO, you draw 2 penalty cards. The catch can only be made before the next player plays. In UNO With Friends, there is a dedicated button to report a missed UNO call.</p>
+            </article>
+            <article>
+              <h3>What are the UNO Flip Dark Side cards?</h3>
+              <p>The <strong>UNO Flip Dark Side</strong> colors are Orange, Pink, Teal, and Purple. Dark Side special cards include <strong>Draw Five</strong> (forces the next player to draw 5 cards), <strong>Skip Everyone</strong> (all other players are skipped), and <strong>Wild Draw Color</strong> (the next player must keep drawing until they pull a specific color). Dark Side cards are far more powerful than Light Side equivalents.</p>
+            </article>
+            <article>
+              <h3>Can I install UNO With Friends as an app?</h3>
+              <p><strong>UNO With Friends</strong> is a <strong>Progressive Web App (PWA)</strong> — install it free on Android, iPhone, or desktop. On Android (Chrome): tap the browser menu and select "Add to Home Screen". On iPhone (Safari): tap Share, then "Add to Home Screen". On desktop (Chrome/Edge): click the install icon in the address bar. Launches fullscreen like a native app.</p>
+            </article>
+          </section>
+        </main>
+        <footer>
+          <nav>
+            <a href="/about">About Us</a>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms &amp; Conditions</a>
+            <a href="/contact">Contact Us</a>
+          </nav>
+        </footer>
+      </noscript>
+    </div>
+    <!-- Google Translate Widget Container (hidden) -->
+    <div id="google_translate_element" style="display:none;"></div>
+    <script type="text/javascript">
+      window.googleTranslateElementInit = function() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          includedLanguages: 'en,es,pt,de,fr,it,pl,ru,ja,zh-TW,ko,hi',
+          autoDisplay: false
+        }, 'google_translate_element');
+      };
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
